@@ -1,0 +1,6 @@
+{
+  "name": "CVCraft AI",
+  "description": "A modern AI-powered resume builder and professional career document architect to design and optimize resumes, cover letters, and track job applications.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
